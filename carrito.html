@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoniCart | Carrito</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <div class="logo-mark" aria-label="Logo de MoniCart">M</div>
+          <div>
+            <p class="eyebrow">Ruta: carrito</p>
+            <h1>Tu carrito</h1>
+            <p class="subtitle">Revisa lo seleccionado, ajusta cantidades y prepara la compra sin métodos de pago aún.</p>
+          </div>
+        </div>
+        <div class="pill-group">
+          <span class="pill">Guardado en tu navegador</span>
+          <span class="pill">Sin pagos activos</span>
+        </div>
+      </header>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a class="nav-link" href="index.html">Inicio</a>
+        <a class="nav-link" href="catalogo.html">Catálogo</a>
+        <a class="nav-link" href="promociones.html">Promociones</a>
+        <a class="nav-link active" href="carrito.html">Carrito</a>
+        <a class="nav-link login-link" href="login.html">Iniciar sesión</a>
+      </nav>
+
+      <main class="layout-grid">
+        <section class="content-column">
+          <article class="hero-card glass-card">
+            <div>
+              <p class="eyebrow">Resumen</p>
+              <h2>Tu selección de monitores está lista para revisar.</h2>
+              <p>Desde esta ruta puedes ajustar unidades, eliminar productos y volver al catálogo si deseas seguir comparando.</p>
+            </div>
+            <div class="mini-grid">
+              <div class="mini-card accent">Carrito persistente</div>
+              <div class="mini-card">Revisión rápida</div>
+              <div class="mini-card">Entrega en 48 h</div>
+              <div class="mini-card accent">Sin pago todavía</div>
+            </div>
+          </article>
+        </section>
+
+        <aside class="cart-card glass-card">
+          <div class="section-heading cart-header">
+            <div>
+              <p class="eyebrow">Tu selección</p>
+              <h3>Carrito</h3>
+            </div>
+            <span id="cart-count" class="badge">0 productos</span>
+          </div>
+          <div id="cart-items" class="cart-items"></div>
+          <div class="summary-box">
+            <div class="summary-row"><span>Subtotal</span><strong id="subtotal">$0</strong></div>
+            <div class="summary-row"><span>Envío</span><strong id="shipping">$0</strong></div>
+            <div class="summary-row total"><span>Total</span><strong id="total">$0</strong></div>
+          </div>
+          <button id="checkout-btn" class="checkout-btn" disabled>Confirmar selección</button>
+          <p class="small-note">Aún no habilitamos métodos de pago en esta vista.</p>
+        </aside>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

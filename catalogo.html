@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoniCart | Catálogo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <div class="logo-mark" aria-label="Logo de MoniCart">M</div>
+          <div>
+            <p class="eyebrow">Ruta: catálogo</p>
+            <h1>Catálogo de monitores</h1>
+            <p class="subtitle">Explora los modelos más buscados y agrega tu favorito al carrito desde aquí.</p>
+          </div>
+        </div>
+        <div class="pill-group">
+          <span class="pill">6 modelos disponibles</span>
+          <span class="pill">Envío rápido</span>
+        </div>
+      </header>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a class="nav-link" href="index.html">Inicio</a>
+        <a class="nav-link active" href="catalogo.html">Catálogo</a>
+        <a class="nav-link" href="promociones.html">Promociones</a>
+        <a class="nav-link" href="carrito.html">Carrito</a>
+        <a class="nav-link login-link" href="login.html">Iniciar sesión</a>
+      </nav>
+
+      <main class="layout-grid">
+        <section class="content-column">
+          <article class="hero-card glass-card">
+            <div>
+              <p class="eyebrow">Catálogo completo</p>
+              <h2>Navega por modelos para oficina, diseño y gaming.</h2>
+              <p>Compara especificaciones, elige el tamaño ideal y añade tu selección al carrito en cualquier momento.</p>
+              <div class="hero-actions">
+                <a class="primary-btn" href="carrito.html">Ir al carrito</a>
+                <a class="ghost-btn" href="promociones.html">Ver promociones</a>
+              </div>
+            </div>
+            <div class="mini-grid">
+              <div class="mini-card accent">IPS • 165 Hz</div>
+              <div class="mini-card">4K • USB-C</div>
+              <div class="mini-card">Ultrawide</div>
+              <div class="mini-card accent">Soporte en línea</div>
+            </div>
+          </article>
+
+          <section class="products-card glass-card">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Monitores</p>
+                <h3>Todos los modelos</h3>
+              </div>
+              <span class="badge">6 modelos</span>
+            </div>
+            <div id="product-grid" class="product-grid"></div>
+          </section>
+        </section>
+
+        <aside class="cart-card glass-card">
+          <div class="section-heading cart-header">
+            <div>
+              <p class="eyebrow">Tu selección</p>
+              <h3>Carrito</h3>
+            </div>
+            <span id="cart-count" class="badge">0 productos</span>
+          </div>
+          <div id="cart-items" class="cart-items"></div>
+          <div class="summary-box">
+            <div class="summary-row"><span>Subtotal</span><strong id="subtotal">$0</strong></div>
+            <div class="summary-row"><span>Envío</span><strong id="shipping">$0</strong></div>
+            <div class="summary-row total"><span>Total</span><strong id="total">$0</strong></div>
+          </div>
+          <a class="ghost-btn" href="carrito.html" style="display:block; margin-top:10px;">Ver detalle</a>
+        </aside>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Catálogo de monitores premium, soporte y contacto para tu tienda local con carrito y selección rápida." />
+    <title>MoniCart | Catálogo de monitores</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <div class="logo-mark" aria-label="Logo de MoniCart">M</div>
+          <div>
+            <p class="eyebrow">Tu tienda de monitores</p>
+            <h1>MoniCart</h1>
+            <p class="subtitle">Catálogo elegante, imágenes reales, especificaciones claras y una experiencia suave para escritorio y iPhone.</p>
+          </div>
+        </div>
+        <div class="pill-group">
+          <span class="pill">Envío gratis desde $75.000</span>
+          <span class="pill">Soporte técnico rápido</span>
+          <span class="pill">Sin métodos de pago todavía</span>
+        </div>
+      </header>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a class="nav-link" href="index.html">Inicio</a>
+        <a class="nav-link" href="catalogo.html">Catálogo</a>
+        <a class="nav-link" href="promociones.html">Promociones</a>
+        <a class="nav-link" href="carrito.html">Carrito</a>
+        <a class="nav-link login-link" href="login.html">Iniciar sesión</a>
+      </nav>
+
+      <main class="layout-grid">
+        <section class="content-column">
+          <article id="inicio" class="hero-card glass-card">
+            <div>
+              <p class="eyebrow">Nueva colección</p>
+              <h2>Monitores premium para trabajo, diseño y gaming con una experiencia visual muy suave.</h2>
+              <p>
+                Revisa el catálogo, compara especificaciones y añade tu favorito al carrito sin complicaciones.
+              </p>
+              <div class="hero-actions">
+                <a class="primary-btn" href="carrito.html">Ver carrito</a>
+                <a class="ghost-btn" href="promociones.html">Centro de ayuda</a>
+              </div>
+            </div>
+            <div class="mini-grid">
+              <div class="mini-card accent">IPS • 165 Hz</div>
+              <div class="mini-card">4K • USB-C</div>
+              <div class="mini-card">Calidad de imagen</div>
+              <div class="mini-card accent">Asesoría rápida</div>
+            </div>
+          </article>
+
+          <section class="feature-strip">
+            <article class="feature-card">Pantallas ultra nítidas y colores precisos para diseño y edición.</article>
+            <article class="feature-card">Diseño ergonómico y montaje fácil para oficina o estudio.</article>
+            <article class="feature-card">Catálogo organizado para comparar especificaciones en segundos.</article>
+          </section>
+
+          <section id="catalogo" class="products-card glass-card">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Catálogo</p>
+                <h3>Monitores destacados</h3>
+              </div>
+              <span class="badge">6 modelos</span>
+            </div>
+            <div id="product-grid" class="product-grid"></div>
+          </section>
+
+          <section id="promociones" class="promos-grid">
+            <article class="promo-card glass-card">
+              <p class="eyebrow">Promociones</p>
+              <h3>Paquetes para oficina y gaming</h3>
+              <p class="small-copy">Elige un monitor premium con accesorios, soporte y montaje ideal para tu espacio.</p>
+            </article>
+            <article class="promo-card glass-card accent-promo">
+              <p class="eyebrow">Oferta</p>
+              <h3>20% OFF en modelos 24"</h3>
+              <p class="small-copy">Aprovecha la promoción de inicio de temporada en monitores IPS y Full HD.</p>
+            </article>
+            <article class="promo-card glass-card">
+              <p class="eyebrow">Entrega</p>
+              <h3>Envío rápido en 48 horas</h3>
+              <p class="small-copy">Tu pedido llega con guía, montaje básico y soporte para configuración inicial.</p>
+            </article>
+          </section>
+
+          <section id="help-section" class="support-grid">
+            <article class="support-card glass-card">
+              <p class="eyebrow">Centro de ayuda</p>
+              <h3>Todo lo que necesitas saber</h3>
+              <ul class="help-list">
+                <li>Cómo elegir tamaño, resolución y tasa de refresco.</li>
+                <li>Compatibilidad con PC, Mac y consolas.</li>
+                <li>Tiempo de entrega, devoluciones y soporte postventa.</li>
+              </ul>
+            </article>
+            <article class="contact-card glass-card">
+              <p class="eyebrow">Contacto</p>
+              <h3>Estamos cerca para ayudarte</h3>
+              <p class="small-copy">Escríbenos por WhatsApp, correo o chat para asesoría rápida.</p>
+              <div class="contact-pills">
+                <span class="pill">soporte@monicart.local</span>
+                <span class="pill">+56 9 1234 5678</span>
+                <span class="pill">Horario: Lun–Sáb, 09:00–19:00</span>
+              </div>
+            </article>
+          </section>
+        </section>
+
+        <aside id="carrito" class="cart-card glass-card">
+          <div class="section-heading cart-header">
+            <div>
+              <p class="eyebrow">Tu selección</p>
+              <h3>Carrito</h3>
+            </div>
+            <span id="cart-count" class="badge">0 productos</span>
+          </div>
+
+          <div id="cart-items" class="cart-items">
+            <p class="empty-state">Aún no has agregado monitores. Elige un modelo para empezar.</p>
+          </div>
+
+          <div class="summary-box">
+            <div class="summary-row"><span>Subtotal</span><strong id="subtotal">$0</strong></div>
+            <div class="summary-row"><span>Envío</span><strong id="shipping">$0</strong></div>
+            <div class="summary-row total"><span>Total</span><strong id="total">$0</strong></div>
+          </div>
+
+          <button id="checkout-btn" class="checkout-btn" disabled>Confirmar selección</button>
+          <p class="small-note">Aún no habilitamos métodos de pago en esta vista. La compra se prepara para revisión.</p>
+        </aside>
+      </main>
+
+      <section id="login" class="login-card glass-card">
+        <div>
+          <p class="eyebrow">Iniciar sesión</p>
+          <h3>Accede a tu cuenta de MoniCart</h3>
+          <p class="small-copy">Consulta tu historial, guarda favoritos y recibe asesoría personalizada.</p>
+        </div>
+        <button class="ghost-btn">Entrar</button>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
